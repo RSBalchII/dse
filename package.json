@@ -4,6 +4,10 @@
   "description": "Deterministic Semantic Expansion - synonym matching without embeddings",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RSBalchII/dse.git"
+  },
   "keywords": [
     "synonym",
     "semantic",
@@ -15,8 +19,7 @@
   "author": "Robert Balch II",
   "license": "Elastic-2.0",
   "scripts": {
-    "build": "tsc",
-    "prepublishOnly": "npm run build"
+    "build": "tsc"
   },
   "devDependencies": {
     "@types/node": "^18.0.0",
