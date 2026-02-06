@@ -1,0 +1,25 @@
+{
+  "name": "@rbalchii/dse",
+  "version": "1.0.0",
+  "description": "Deterministic Semantic Expansion - synonym matching without embeddings",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "keywords": [
+    "synonym",
+    "semantic",
+    "nlp",
+    "expansion",
+    "matching",
+    "no-ml"
+  ],
+  "author": "Robert Balch II",
+  "license": "Elastic-2.0",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^18.0.0",
+    "typescript": "^4.9.0"
+  }
+}
